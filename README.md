@@ -2,7 +2,7 @@
 
 我们在 DeepSeek Harness（DSH）里遇到过两种很不同的错误：**用户只问一个功能，代理却修改了它；代理在对话里接受了纠正，交付文件却仍保留旧说法。** 这个仓库记录我们怎样把这类问题变成可检查的条件，并说明哪些措施还只是试点。
 
-**阅读顺序** · [场景与改动](docs/changes.md) · [插件来源和版本](docs/plugins.md) · [对照实验和审计数据](docs/evidence.md) · [回退与复验](docs/rollback.md)
+**阅读顺序** · [开发护栏：哪些真的能拦](docs/development-gates.md) · [场景与改动](docs/changes.md) · [插件来源和版本](docs/plugins.md) · [对照实验和审计数据](docs/evidence.md) · [回退与复验](docs/rollback.md)
 
 | 问题 | 我们改了什么 | 什么还不能保证 |
 |---|---|---|
